@@ -1,0 +1,6 @@
+{
+  "name": "GreenSkn Smart Image Capture & Upload",
+  "description": "Progressive Web Application (PWA) for automated R&D image capture, optimization (1600x1200 85% JPEG), standardized naming, Google Drive upload, and AI fruit analysis.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
